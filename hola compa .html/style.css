@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    border: 1px solid red;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}
+
+.uno,
+.dos,
+.tres{
+    border: 1px solid black;
+    width: 450px;
+    height: 100px;
+}
+.uno{
+
+    background-color: gold;
+    flex-grow: 1;
+
+}
+
+.dos{
+    background-color: darkmagenta;
+
+}
+
+.tres{
+
+    background-color: darkgray;
+
+    flex-grow: 1;
+}
+

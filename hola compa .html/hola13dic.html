@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="#">
+        <label for="nombre">nombre</label>
+        <input type="text" id="nombre" placeholder="Jhon Williams/Jhon Powell">
+
+        <label for="emailInput">email</label>
+        <input type="email" name="emailData" id="emailInput" placeholder="hola@ejemplo.com" required>
+
+        <label for="tenis">tenis</label>
+        <input type="checkbox" name="tenisData" id="tenisData">
+
+        <label for="futbol">futbol</label>
+        <input type="checkbox" name="futbolData" id="futbolData">
+        
+    <fieldset>
+        <legend>seleccione su talla</legend>
+
+        <!--La clave pas aque se deseleccione uno marco al otro que tenga el mismo nombre-->
+
+        <label for="tallaSmall">Small</label>
+        <input type="radio" name="talla" id="tallaSmall">
+
+        <label for="tallaMediana">medium</label>
+        <input type="radio" name="talla" id="tallaMediana">
+
+        <label for="tallaLarge">large</label>
+        <input type="radio" name="talla" id="tallaLarge">
+        
+    </fieldset>
+
+    <label for="paises">seleccione su pais</label>
+    <select name="pais" id="paises">
+            <option value="ar">Argentina</option>
+            <option value="ch">China</option>
+            <option value="mx">Mexico</option>
+            <option value="gr">Gemrmany</option>
+            <option value="us">Unitesd States</option>
+    </select>
+    <label for="mensaje">deje su comentario</label>
+     <textarea name="mensaje" id="mensaje" cols="30" rows="5" placeholder="me gusto la clase del profe"></textarea>
+
+    <input type="submit" value="enviar">
+    </form>
+</body>
+</html>
